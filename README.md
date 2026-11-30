@@ -6,6 +6,7 @@
 <p align="center">
   <font size="4">
     <b>
+      <img src="https://img.icons8.com/fluency/48/g-letter.png" alt="G Logo" width="22" height="22" align="absmiddle" /> Garena Free Fire &nbsp;|&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="22" height="22" align="absmiddle" /> Python Backend &nbsp;|&nbsp;
       <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" width="22" height="22" align="absmiddle" /> Telegram Bot (@kobir_dev) &nbsp;|&nbsp;
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" align="absmiddle" /> GitHub
@@ -41,6 +42,9 @@
 </p>
 
 <p align="center">
+  <a href="https://www.garena.com" target="_blank">
+    <img src="https://img.shields.io/badge/G-GARENA%20FREE%20FIRE-E11D48?style=for-the-badge&logoColor=white" alt="G Garena Free Fire" />
+  </a>
   <a href="https://t.me/kobir_dev" target="_blank">
     <img src="https://img.shields.io/badge/TELEGRAM-@kobir__dev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
